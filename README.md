@@ -1,3 +1,5 @@
+<a href="https://weond.com"><img align="right" src="https://weond.com/brand/badge/runs-on-weond-dark.svg" alt="Runs on Weond"></a>
+
 # Hypr Connect Agent (Rust)
 
 Windows ve Linux'ta aynı kaynak kodundan çalışan yerel ağ ajanıdır. Varsayılan olarak
